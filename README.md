@@ -23,6 +23,27 @@
 ## Books
 Books I have read with comments and notes.
 
+## 2026-11-22 The Connected Species
+Mark Williams
+
+This book explain human differentation based upon our ability to recognize faces is a very old part of our brain. 
+He explains interesting experiments to discover evidence that we can recognize facial expression even in groups well before we are consciously aware.
+By flashing subliminal pictures researchers were able to influence subsequent conscious judgements.
+This explains our 'racial bias' to some degree.
+The author relates this to the value of in-group vs out-group judgements.
+
+## 2026-11-18 The Hidden Half
+Michael Blastland
+
+This book presents the view the science and data is generally not as conclusive as is often presented.
+
+It comes from the point of view that both genes and environment alone do not explain the variation seen in nature.
+The example of the marbled crayfish is interesting. A parthogenic animal(doesnt need a mate to reproduce). All animals are genetically identical yet they have tremedous variation  even when raised in identical conditions.
+
+Interesting information on Numbers Needed To Treat - which shows the relationship between medical treatment and percentage of patients who benefit.
+For the 10 best selling medicines the best is 1 in 4 and the worst is 1 in 25.  This shows that medicine is generally a chance at a benefit.
+
+
 ## 2026-11-12 The Social Instinct: How Cooperation Shaped The World
 Nichola Raihani
 
@@ -109,7 +130,7 @@ This book presented the view that thought - is best done in diverse groups and o
 I appreciated this book introducting me to extensions of things I knew.
 For example this book described how the 'Linda Bank Teller' bias is circumvented by group consideration.
 
-This quote stuck out: `Liberalims is the tryanny of tolerance` and presents the view that in a liberal society it is necessary to be tolerant of alternative viewpoints.
+This quote stuck out: `Liberalism is the tryanny of tolerance` and presents the view that in a liberal society it is necessary to be tolerant of alternative viewpoints.
 
 ## 2026-08-09 Nudge : The Final Edition
 Richard Thaler

@@ -30,6 +30,8 @@ Interesting book which talks about techiques to get to high quality information.
 
 I particular liked the idea of blind experiments where scientists are preventing from knowing if there data is real or fake until after they have produced their analysis.
 
+Another particularly interesting topic was the discussion of False Negative, False Positive tradeoff.
+Any time there is a test with a threshold there is a decision on how to deal to ratio of False Negatives vs False Positives. You can raise the threshold to reduce one but this causes an increase in the other.
 
 ## 2026-11-22 The Connected Species
 Mark Williams

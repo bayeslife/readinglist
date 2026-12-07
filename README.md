@@ -23,6 +23,14 @@
 ## Books
 Books I have read with comments and notes.
 
+## 2026-12-07 Third Millenium Thinking
+Saul Paul, John Campbell, Robert Macounn
+
+Interesting book which talks about techiques to get to high quality information.
+
+I particular liked the idea of blind experiments where scientists are preventing from knowing if there data is real or fake until after they have produced their analysis.
+
+
 ## 2026-11-22 The Connected Species
 Mark Williams
 
